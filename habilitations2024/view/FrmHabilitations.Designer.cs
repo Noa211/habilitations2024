@@ -1,7 +1,7 @@
 ﻿
 namespace habilitations2024
 {
-    partial class Form1
+    partial class FrmHabilitations
     {
         /// <summary>
         /// Variable nécessaire au concepteur.
@@ -29,13 +29,34 @@ namespace habilitations2024
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.lstValeurs = new System.Windows.Forms.ListBox();
+            this.SuspendLayout();
+            // 
+            // lstValeurs
+            // 
+            this.lstValeurs.FormattingEnabled = true;
+            this.lstValeurs.ItemHeight = 16;
+            this.lstValeurs.Location = new System.Drawing.Point(377, 178);
+            this.lstValeurs.Name = "lstValeurs";
+            this.lstValeurs.Size = new System.Drawing.Size(120, 84);
+            this.lstValeurs.TabIndex = 0;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.lstValeurs);
+            this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.ListBox lstValeurs;
     }
 }
 
